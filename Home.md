@@ -5,12 +5,9 @@ Welcome to the sound-cloud-clone wiki!
 
 <ul>
 <li> mvp list </li>
-<li> mvp list </li>
-<li> mvp list </li>
-<li> mvp list </li>
-Schema
-Sample State
-Frontend routes and components
-Backend routes
+<li> schema </li>
+<li> sample state </li>
+<li> frontend routes and components </li>
+<li> backend routes </li>
 </ul>
 
