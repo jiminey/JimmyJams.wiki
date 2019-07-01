@@ -1,3 +1,3 @@
 Welcome to the sound-cloud-clone wiki!
 
-<h1> Bluebird Design Documents </h1> 
+<h1> SoundCloud Design Documents </h1> 
