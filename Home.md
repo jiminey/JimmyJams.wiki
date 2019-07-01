@@ -1,3 +1,3 @@
 Welcome to the sound-cloud-clone wiki!
 
-<h1> Sound Cloud Design Documents </h1> 
+<h1> sound cloud design documents </h1> 
