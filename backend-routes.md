@@ -8,7 +8,7 @@
 * DELETE /api/session -logout
 ### Users
 * POST /api/users - signup
-* GET /api/users/:id - fetch a specific User's profile
+* GET /api/users/:id - fetch a specific user's profile
 ### Songs
 * GET /api/songs/:id- fetch a specific song
 * GET /api/songs - fetch all songs
