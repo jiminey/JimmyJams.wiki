@@ -16,7 +16,7 @@
 ## Users
 * `/users/:id`
    * UserShow
-* `/users/:id/songs
+* `/users/:id/songs`
    * UserSongIndex
       * UserSongIndexItem
 
