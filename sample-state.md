@@ -59,7 +59,7 @@
             errors: {
                 login: ["Incorrect username/password combination"],
                     uploadSong: ["Song title cannot be blank"],
-  },
+            },
             session: { currentUserId: 24 }
 }
 
