@@ -1,4 +1,4 @@
-# Users
+# users
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -10,7 +10,31 @@
 | updated_at      | datetime  | not null                  |
 
 
-# Songs
+
+# songs
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| user_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+
+
+# playlists
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| user_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+
+# playlist's songs
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
