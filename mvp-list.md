@@ -12,8 +12,7 @@
 * Users can edit their song information (update)
 * Users can remove their own songs (delete)
 
-
-## 4. Continuous audio with progress bar (3days)
+## 4. Continuous audio with progress bar (2 days)
 * Audio player can play a song
 * Audio player will have play button and volume control
 * Audio persists while searching through site 
@@ -25,13 +24,18 @@
 * User's page will show list of other users that they follow 
 * Users can visit other user's pages
 
-## 6. Comments (1 day)
+## 6. Playlists (1 day)
+* User will have a playlist
+* Playlist will have a title
+* Playlist will be able to display user's songs 
+
+## 7. Comments (1 day)
 * Users can post comments on songs
 * Users can delete their own comments
 
-## 7. Production README
+## 8. Production README
 * Description of JimmyJams and it's features
 
-## 8. (BONUS) Audio Wave Visualize
+## 9. (BONUS) Audio Wave Visualize
 
-## 9. (BONUS) Likes 
+## 10. (BONUS) Likes 
