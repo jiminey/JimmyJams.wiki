@@ -1,7 +1,7 @@
 ## Components
 
 * Root
-   *  App
+   * App
       * Navbar
       * MainComponents
       * AudioPlayer
@@ -15,21 +15,21 @@
 
 ## Users
 * `/users/:id`
-  *UserShow
+   * UserShow
 * `/users/:id/songs
-  *UserSongIndex
-     *UserSongIndexItem
+   * UserSongIndex
+      * UserSongIndexItem
 
 ## Songs
 * `/songs/:id`
-  *SongShow
-      *CommentContainer
-          *CommentForm
-          *CommentIndexItem
+   * SongShow
+       * CommentContainer
+           * CommentForm
+           * CommentIndexItem
 * `/songs/upload`
-  *SongForm
+   * SongForm
 * `/songs/:id/edit
-  *SongEditForm
+   * SongEditForm
 
 
 ## Playlists
