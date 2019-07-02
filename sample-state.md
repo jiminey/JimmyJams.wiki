@@ -1,6 +1,4 @@
-
-
-
+```js
 {
     entities: {
         users: {
@@ -63,7 +61,7 @@
                     uploadSong: ["Song title cannot be blank"],
   },
             session: { currentUserId: 24 }
-        }
+}
 
 
 
