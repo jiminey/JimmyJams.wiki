@@ -1,10 +1,10 @@
-Welcome to the sound-cloud-clone wiki!
+Welcome to the JimmyJams wiki!
 
-<h1> sound cloud design documents </h1> 
+<h1> JimmyJams design documents </h1> 
 
 
 <ul>
-<li> mvp list </li>
+[mvp list](https://github.com/jiminey/sound-cloud-clone/wiki/mvp-list)
 <li> schema </li>
 <li> sample state </li>
 <li> frontend routes and components </li>
