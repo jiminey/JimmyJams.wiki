@@ -28,10 +28,14 @@
            * CommentIndexItem
 * `/songs/upload`
    * SongForm
-* `/songs/:id/edit
+* `/songs/:id/edit`
    * SongEditForm
 
 
 ## Playlists
+* `/playlists/:id`
+   *PlaylistShow
+
+
 
 
