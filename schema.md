@@ -9,6 +9,9 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* index on `username`, unique:true
+* index on `session_token`, unique:true
+
 
 
 # songs
@@ -21,6 +24,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* user_id references `users`, unique: true
 
 
 # playlists
@@ -33,7 +37,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-
+* user_id references `users`
 
 # playlist's songs
 
@@ -45,7 +49,8 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-
+* song_id references `songs`
+* user_id referemces `users`
 
 # comments
 | column name | data type | details                        |
@@ -57,5 +62,6 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-
+* song_id references `song`
+* user_id references `user`
 
