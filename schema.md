@@ -1,4 +1,4 @@
-<h1>Users<h1>
+<h1>Users</h1>
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -9,11 +9,11 @@
 | updated_at      | datetime  | not null                  |
 
 
-<h1>Songs<h1>
+<h1>Songs</h1>
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
 | user_id     | integer   | not null, indexed, foreign key |
-| created_at  | datetime  |                                |
-| updated_at  | datetime  |                                |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
