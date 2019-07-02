@@ -1,4 +1,4 @@
-#Users
+# Users
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -10,7 +10,7 @@
 | updated_at      | datetime  | not null                  |
 
 
-#Songs
+# Songs
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
