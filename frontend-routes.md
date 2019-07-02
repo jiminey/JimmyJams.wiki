@@ -34,7 +34,7 @@
 
 ## Playlists
 * `/playlists/:id`
-   *PlaylistShow
+   * PlaylistShow
 
 
 
