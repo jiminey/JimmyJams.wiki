@@ -1,4 +1,4 @@
-# users
+# `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -9,23 +9,27 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* index on `username`, unique:true
-* index on `session_token`, unique:true
+* index on `username, unique:true`
+* index on `session_token, unique:true`
+* user has_many `uploaded_songs` 
+* user has_one `playlist`
+* user has_many `user_comments`
 
 
-
-# songs
+# `songs`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null                       |
-| `user_id`     | integer   | not null, indexed, foreign key |
+| `uploader_id`     | integer   | not null, indexed, foreign key |
+| `artist`      | string    | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* user_id references `users`, unique: true
-
+* songs belongs_to a user through foreign_key: `uploader_id`
+* songs has_many `playlist_songs`
+* songs has_many `song_comments`
 
 # playlists
 
@@ -33,11 +37,12 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null                       |
-| `user_id`     | integer   | not null, indexed, foreign key |
+| `creator_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* user_id references `users`
+* playlist belongs_to a user through foreign key: `creator_id`
+* playlist has_many playlist_songs 
 
 # playlist's songs
 
@@ -45,23 +50,23 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `song_id`     | integer   | not null, indexed, foreign key |
-| `user_id`     | integer   | not null, indexed, foreign key |
+| `playlist_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* song_id references `songs`
-* user_id references `users`
+* playlist_songs belongs_to a song through foreign key: `song_id`
+* playlist_songs belongs_to a playlist through foreign key: `playlist_id`
 
 # comments
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `body`        | text      | not null                       |
-| `song_id`     | integer   | not null, indexed, foreign key |
-| `user_id`     | integer   | not null, indexed, foreign key |
+| `song_comment_id`     | integer   | not null, indexed, foreign key |
+| `user_comment_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* song_id references `song`
-* user_id references `user`
+* comments belongs_to a user through foreign key: `user_comment_id`
+* comments belongs_to a song through foreign key: `song_comment_id`
 
