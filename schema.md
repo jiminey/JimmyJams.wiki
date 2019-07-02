@@ -50,7 +50,7 @@
 | updated_at  | datetime  | not null                       |
 
 * song_id references `songs`
-* user_id referemces `users`
+* user_id references `users`
 
 # comments
 | column name | data type | details                        |
