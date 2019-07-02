@@ -7,10 +7,10 @@
 * Users are restricted from certain features depending on their login status (ie: deleting songs, signing up when logged in, etc.)
 
 # 3. Song CRUD (2 days)
-1. Users can upload a song (create)
-1. Users can listen to other users' uploaded songs (read)
-1. Users can edit their song information (update)
-1. Users can remove their own songs (delete)
+* Users can upload a song (create)
+* Users can listen to other users' uploaded songs (read)
+* Users can edit their song information (update)
+* Users can remove their own songs (delete)
 
 
 # 4. Continuous audio with progress bar (3days)
@@ -20,17 +20,17 @@
 * Progress bar displays progression of song and allow user to skip through parts
 
 # 5. Users' Pages (2 days)
-User's page will display a profile picture
-User's page will show user's playlist
-User's page will show list of other users that they follow 
-Users can visit other user's pages
+* User's page will display a profile picture
+* User's page will show user's playlist
+* User's page will show list of other users that they follow 
+* Users can visit other user's pages
 
 # 6. Comments (1 day)
-Users can post comments on songs
-Users can delete their own comments
+* Users can post comments on songs
+* Users can delete their own comments
 
 # 7. Production README
-Description of JimmyJams and it's features
+* Description of JimmyJams and it's features
 
 # 8. (BONUS) Audio Wave Visualize
 
