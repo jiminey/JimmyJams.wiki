@@ -1,15 +1,24 @@
 
 # Routes
+
 ## HTML
+
 * GET / StaticPagesController#root
+
 ## API Endpoints
+
 ### Session
+
 * POST /api/session -login
 * DELETE /api/session -logout
+
 ### Users
+
 * POST /api/users - signup
 * GET /api/users/:id - fetch a specific user's profile
+
 ### Songs
+
 * GET /api/songs/:id- fetch a specific song
 * GET /api/songs - fetch all songs
 * POST /api/songs- upload/create a song
@@ -17,13 +26,11 @@
 * DELETE /api/songs/:id - remove a song
 
 ### Playlists
-* GET /api/playlists/:id- fetch a specific playlist
-* GET /api/playlists - fetch all user's playlists
-* POST /api/playlists- create a playlist
-* PATCH /api/playlists/:id- edit a playlist's attributes
-* DELETE /api/playlists/:id - remove a playlist
 
+* GET /api/playlists/:id- fetch user's playlist
+* PATCH /api/playlists/:id- edit a playlist's attributes
 
 ### Comments
+
 * POST /api/comments - create a comment on a song
 * DELETE /api/comments- delete a comment
