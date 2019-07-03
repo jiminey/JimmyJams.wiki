@@ -1,41 +1,41 @@
-## Components
+## `Components`
 
-* Root
-   * App
-      * Navbar
-      * MainComponents
-      * AudioPlayer
+* `Root`
+   * `App`
+      * `Navbar`
+      * `MainComponents`
+      * `AudioPlayer`
 
-## SplashPage
+## `SplashPage`
 * `/`
 
-## Login/Signup
+## `Login/Signup`
 * `/login`
 * `/signup`
 
-## Users
+## `Users`
 * `/users/:userId`
-   * UserShow
+   * `UserShow`
 * `/users/:id/songs`
-   * UserSongIndex
-      * UserSongIndexItem
+   * `UserSongIndex`
+      * `UserSongIndexItem`
 
 ## Songs
 * `/songs/:songId`
-   * SongShow
-       * CommentContainer
-           * CommentForm
-           * CommentIndexItem
+   * `SongShow`
+       * `CommentContainer`
+           * `CommentForm`
+           * `CommentIndexItem`
 * `/songs/upload`
-   * SongForm
+   * `SongForm`
 * `/songs/:songId/edit`
-   * SongEditForm
+   * `SongEditForm`
 
 
 ## Playlists
 * `/playlists/:playlistId`
-   * PlaylistShow
+   * `PlaylistShow`
 * `/playlists/:playlistId/edit`
-   * PlaylistEditForm
+   * `PlaylistEditForm`
 
 
