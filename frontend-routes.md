@@ -14,28 +14,28 @@
 * `/signup`
 
 ## Users
-* `/users/:id`
+* `/users/:userId`
    * UserShow
 * `/users/:id/songs`
    * UserSongIndex
       * UserSongIndexItem
 
 ## Songs
-* `/songs/:id`
+* `/songs/:songId`
    * SongShow
        * CommentContainer
            * CommentForm
            * CommentIndexItem
 * `/songs/upload`
    * SongForm
-* `/songs/:id/edit`
+* `/songs/:songId/edit`
    * SongEditForm
 
 
 ## Playlists
-* `/playlists/:id`
+* `/playlists/:playlistId`
    * PlaylistShow
-* `/playlists/:id/edit`
+* `/playlists/:playlistId/edit`
    * PlaylistEditForm
 
 
